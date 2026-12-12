@@ -4,42 +4,46 @@
     {
       "id": "n1",
       "type": "text",
-      "x": 60,
+      "x": 50,
       "y": 60,
       "fields": {
         "text": "Write a wistful 90s trip-hop track. Repeat the hook."
-      }
+      },
+      "w": 310
     },
     {
       "id": "n2",
       "type": "llm",
-      "x": 340,
+      "x": 485,
       "y": 20,
       "fields": {
         "system": "You are a songwriter. Write only the lyrics — no title, no commentary.",
         "model": "z-ai/glm-5.3-flash"
-      }
+      },
+      "w": 310
     },
     {
       "id": "n3",
       "type": "llm",
-      "x": 620,
+      "x": 920,
       "y": 260,
       "fields": {
         "system": "You invent a musical style that fits the given lyrics. Reply with only the style, richly descriptive — no commentary.",
         "model": "z-ai/glm-5.3-flash"
-      }
+      },
+      "w": 310
     },
     {
       "id": "n4",
       "type": "music",
-      "x": 900,
+      "x": 1355,
       "y": 60,
       "fields": {
         "instrumental": false,
         "model": "minimax/music-3",
         "response_format": "mp3"
-      }
+      },
+      "w": 310
     }
   ],
   "links": [

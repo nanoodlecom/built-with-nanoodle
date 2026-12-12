@@ -4,40 +4,44 @@
     {
       "id": "n1",
       "type": "upload",
-      "x": 60,
+      "x": 50,
       "y": 120,
-      "fields": {}
+      "fields": {},
+      "w": 310
     },
     {
       "id": "n2",
       "type": "vision",
-      "x": 340,
+      "x": 485,
       "y": 100,
       "fields": {
         "q": "Describe this image in vivid, concrete detail.",
         "model": "google/gemini-3.8-flash"
-      }
+      },
+      "w": 310
     },
     {
       "id": "n3",
       "type": "llm",
-      "x": 620,
+      "x": 920,
       "y": 100,
       "fields": {
         "system": "You are a poet. Turn the description into a wistful four-line poem. Reply with only the poem.",
         "model": "z-ai/glm-5.3-flash"
-      }
+      },
+      "w": 310
     },
     {
       "id": "n4",
       "type": "tts",
-      "x": 900,
+      "x": 1355,
       "y": 100,
       "fields": {
         "model": "Minimax-Speech-2.8-HD",
         "voice": "Lively_Girl",
         "response_format": "mp3"
-      }
+      },
+      "w": 310
     }
   ],
   "links": [

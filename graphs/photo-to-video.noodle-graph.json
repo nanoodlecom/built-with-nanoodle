@@ -4,33 +4,36 @@
     {
       "id": "n1",
       "type": "text",
-      "x": 60,
+      "x": 50,
       "y": 120,
       "fields": {
         "text": "a tiny sailboat on a glowing bioluminescent sea, night, stars"
-      }
+      },
+      "w": 310
     },
     {
       "id": "n2",
       "type": "image",
-      "x": 400,
+      "x": 485,
       "y": 100,
       "fields": {
         "model": "meta/muse-image/text-to-image",
         "size": "16:9"
-      }
+      },
+      "w": 310
     },
     {
       "id": "n3",
       "type": "ivideo",
-      "x": 740,
+      "x": 920,
       "y": 100,
       "fields": {
         "prompt": "slow push-in, gentle waves, camera drifts forward",
         "model": "minimax-h3-singularity/image-to-video",
         "resolution": "480p",
         "duration": "5"
-      }
+      },
+      "w": 310
     }
   ],
   "links": [

@@ -17,10 +17,10 @@ test("every Try-it link in the README decodes to a valid app payload", () => {
   assert.deepEqual(problems, []);
 });
 
-test("the three graph downloads match the workflows in their Try-it links", () => {
+test("all example downloads match the workflows in their Try-it links", () => {
   const readme = readFileSync(new URL("../README.md", import.meta.url), "utf8");
   const pairs = [...readme.matchAll(/\[Try it\]\(https:\/\/nanoodle\.com\/play#a=(u?)([\w-]+)\) · \[graph JSON\]\((graphs\/[^)]+)\)/g)];
-  const expected = ["image-model-arena", "photo-to-video", "sing"]
+  const expected = ["image-model-arena", "photo-to-video", "see-think-speak", "sing", "teacup-dragon-studio"]
     .map((name) => `graphs/${name}.noodle-graph.json`);
   assert.deepEqual(pairs.map(([, , , path]) => path).filter((path) => expected.includes(path)).sort(), expected);
   for (const [, tag, payload, path] of pairs) {

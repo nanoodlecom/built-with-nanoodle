@@ -7,57 +7,67 @@
       "x": 60,
       "y": 40,
       "fields": {
-        "text": "🥊 Model arena: one prompt, four image models, judged side by side. Hit Run — or swap any contender's model in Settings first."
-      }
+        "text": "Change the scene in Text. Run sends the same description to four paid image models. Compare the size and position of the subject."
+      },
+      "w": 320
     },
     {
       "id": "n2",
       "type": "text",
       "x": 60,
-      "y": 300,
+      "y": 455,
       "fields": {
         "text": "a tiny dragon curled up asleep in a teacup, macro photo, soft morning light"
-      }
+      },
+      "w": 310
     },
     {
       "id": "n3",
       "type": "image",
-      "x": 460,
-      "y": 60,
+      "x": 490,
+      "y": 40,
       "fields": {
-        "model": "gpt-image-2"
+        "model": "gpt-image-2",
+        "size": "1024x1024"
       },
-      "name": "Contender 1"
+      "name": "Contender 1",
+      "w": 310
     },
     {
       "id": "n4",
       "type": "image",
-      "x": 460,
-      "y": 240,
+      "x": 490,
+      "y": 550,
       "fields": {
-        "model": "nano-banana-2-fast"
+        "model": "nano-banana-2-fast",
+        "size": "2k"
       },
-      "name": "Contender 2"
+      "name": "Contender 2",
+      "w": 310
     },
     {
       "id": "n5",
       "type": "image",
-      "x": 460,
-      "y": 420,
+      "x": 490,
+      "y": 1060,
       "fields": {
-        "model": "qwen-image-3"
+        "model": "qwen-image-3",
+        "size": "1k"
       },
-      "name": "Contender 3"
+      "name": "Contender 3",
+      "w": 310
     },
     {
       "id": "n6",
       "type": "image",
-      "x": 460,
-      "y": 600,
+      "x": 490,
+      "y": 1570,
       "fields": {
-        "model": "wavespeed-ai/krea-v2-large/text-to-image"
+        "model": "recraft-v4",
+        "size": "1024x1024"
       },
-      "name": "Contender 4"
+      "name": "Contender 4",
+      "w": 310
     }
   ],
   "links": [
