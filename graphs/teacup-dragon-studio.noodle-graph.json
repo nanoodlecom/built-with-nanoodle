@@ -4,21 +4,23 @@
     {
       "id": "n1",
       "type": "text",
-      "x": 60,
+      "x": 50,
       "y": 120,
       "fields": {
         "text": "a tiny dragon curled up asleep in a teacup, macro photo, soft morning light"
-      }
+      },
+      "w": 310
     },
     {
       "id": "n2",
       "type": "image",
-      "x": 420,
+      "x": 485,
       "y": 100,
       "fields": {
         "model": "kling-image-v4",
         "size": "2048x2048"
-      }
+      },
+      "w": 310
     }
   ],
   "links": [
